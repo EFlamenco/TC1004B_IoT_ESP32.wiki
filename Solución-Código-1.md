@@ -3,7 +3,7 @@ En esta sección se explicara paso a paso el código en el que a través del ESP
 Las librerias ocupadas en Arduino IDE son las siguientes:
 ![image](https://user-images.githubusercontent.com/119152592/204124159-143adc46-37c3-4fb3-a65c-4b7e909a7a71.png)                                                        
 Estas Librerías se encargan de que los distintos métodos y funciones del programa funcionen correctamente.                                                      
-Debido que a través de una conexión a internet escribimos los datos en la base de datos es importante declarar la red y añadir los datos de inicio de sesión a la misma.
+Debido que a través de una conexión a internet escribimos los datos en la base de datos es importante declarar la red y añadir los datos de inicio de sesión a la misma.                                                                                                                                                     
 ![image](https://user-images.githubusercontent.com/119152592/204124215-f5cb33e0-3cb2-4861-af2e-968d116f1523.png)                                                 
 Es importante añadir que si la contraseña de la red no es correcta o no se puede acceder a ella el programa no funcionara.                                                                        
 Después se definen diversas variables las cuáles van a ser fundamentales para nuestro programa.
