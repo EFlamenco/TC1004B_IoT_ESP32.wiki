@@ -18,8 +18,13 @@ Antes de describir las conexiones es importante listar todos los elementos usado
 ![image](https://user-images.githubusercontent.com/119152592/204128062-34f9672e-ac33-41cc-a664-483bcf78480d.png)
 
 Conexiones utilizadas.
-* Sensor DHT11
+* Sensor DHT11 (Pin utilizado 14)                                                                                                                                     
 ![esp32 dht11 sensor](https://user-images.githubusercontent.com/119152592/204128019-936ffc65-71b8-424b-9a3d-28bb7b191264.png)                                   
 
-* Display de 7 segmentos
+* Display de 7 segmentos (Pines utilizados 0, 21, 5,23,22,16,19) Cabe mencionar que en la imagen se utiliza un Arduino como microcontrolador en vez de un ESP32 pero las conexiones son las mismas, solo cambian los pines, además se utilizaron resistencias para que el display no se quemara con el voltaje.                          
+![image](https://user-images.githubusercontent.com/119152592/204128737-4694fa1c-c8da-4fe7-8d5e-7625bfb307c2.png)
+
+* Sensor de Distancia Ultrasónico HC-SR04 (Pins Utilizados Trigger=13, Echo=33) Cabe mencionar que en la imagen se utiliza un Arduino como microcontrolador en vez de un ESP32 pero las conexiones son las mismas, solo cambian los pines.                                                                                                                                                                                                                                             
+![image](https://user-images.githubusercontent.com/119152592/204128583-2deac9fe-c490-4f9f-a2ba-ae521e27a6eb.png)
+
 
