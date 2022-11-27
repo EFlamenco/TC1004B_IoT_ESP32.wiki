@@ -9,6 +9,6 @@ Antes de acceder a las demás páginas es muy importante leer esta información,
 
 Después de saber que sensor lee cada variable es importante acceder a la pagina [Conexiones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para conocer más al respecto de estos sensores.
 
-Después de revisar la página de conexiones pasar a [Solución Código 1] (https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-C%C3%B3digo-1) para conocer cómo a través del microcontrolador ESP-32 logramos leer las variables de los sensores y escribirlas en la base de datos de FireBase.
+Después de revisar la página de conexiones pasar a [Solución Código 1](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-C%C3%B3digo-1) para conocer cómo a través del microcontrolador ESP-32 logramos leer las variables de los sensores y escribirlas en la base de datos de FireBase.
 
 En la [Solución Código 2](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-C%C3%B3digo-2) es el proceso que hicimos para a través de python acceder a la base de datos leer información de ella y modificar la misma, dependiendo de una condición.
