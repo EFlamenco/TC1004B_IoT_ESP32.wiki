@@ -9,9 +9,9 @@ Es importante añadir que si la contraseña de la red no es correcta o no se pue
 Después se definen diversas variables las cuáles van a ser fundamentales para nuestro programa.
 ![image](https://user-images.githubusercontent.com/119152592/204124525-42441eab-4ea7-48c7-bc00-f6ad11b7c2b1.png)                                                  
 Como se puede ver en la imagen, a través de estas variables se define el pin que detecta los sensores y se crea una variable para realizar las lecturas.           
-Así como en la parte anterior se definen los pins del display de 7 segmentos y se declaran diversos valores que el display puede tomar. 
+Así como en la parte anterior se definen los pins del display de 7 segmentos y se declaran diversos valores que el display puede tomar.                                
 ![image](https://user-images.githubusercontent.com/119152592/204124686-eaf60e90-2d24-4a1b-b4a5-958844a164a8.png)                                             
-A partir de los valores que puede tomar el display con la función "segment_display" se implementan en nuestro display de 7 segmentos.
+A partir de los valores que puede tomar el display con la función "segment_display" se implementan en nuestro display de 7 segmentos.                                  
 ![image](https://user-images.githubusercontent.com/119152592/204124771-f6b2a713-c7bb-4fda-b2aa-cf0178bb244a.png)
 ![image](https://user-images.githubusercontent.com/119152592/204124788-c1061b32-d9e4-49d2-8b53-ad45d0f50630.png)                                                 
 Después se definen diversos valores para corrobar que nuestra base de datos funcione y se pueda acceder a ella.
