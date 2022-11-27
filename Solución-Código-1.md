@@ -43,7 +43,7 @@ Se escriben los valores ya leídos de los sensores en la base de datos de FireBa
 Por último se lee el dato número de la base de datos para poder desplegar dicho dato en el display de 7 segmentos, así como que se actualiza el tiempo del ciclo.                                                                                                                                                          
 ![image](https://user-images.githubusercontent.com/119152592/204126613-465bffcb-812b-4238-8e95-27548980101d.png)
 
-Si busca revisar más a detalle el código y su implementación revisar este archivo [Código](https://github.com/EFlamenco/TC1004B_IoT_ESP32/blob/main/demo_firebase_ad2022%20(2).aia)
+Si busca revisar más a detalle el código y su implementación revisar este archivo [Código](https://github.com/EFlamenco/TC1004B_IoT_ESP32/blob/main/esp32_firebase_tec_muestra_linux.ino)
 
                                              
 
