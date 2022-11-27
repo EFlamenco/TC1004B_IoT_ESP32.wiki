@@ -20,7 +20,7 @@ Después se crea la autenticación, se accede a la base de datos y se escriben l
 ![image](https://user-images.githubusercontent.com/119152592/204127114-22bcbf1f-389a-4897-ac77-55abe1909a08.png)                                                            
 Luego se leen los datos de la base de datos en nuestro tópico "test" y se guarda el valor de "número" en una variable.                                            
 ![image](https://user-images.githubusercontent.com/119152592/204127171-900678dc-0479-4878-8dcb-2ffe738c660b.png)                                                 
-Por último se comprueba si el valor de usuario es mayor a 9 y para lograr esto parseamos el string que recibimos de "numero" a integer y usamos un condicional, para ver si es mayor a 9 y de ser el caso cambiar el valor en la base de datos por un "elemento mayor a 9"                                              
+Por último se checa si la variable número convertida en Integer es mayor a nueve, si lo es se va a cambiar la variable "usuario" de nuestra base de datos a "elemento mayor a 9", de no serlo así, se quedará con el mismo valor que tenia antes                                              
 ![image](https://user-images.githubusercontent.com/119152592/204127239-d60830b0-94c9-466a-adc8-9c4bd30d3955.png)
 
 Si desea conocer más a detalle sobre el código, checa el código completo aqui: [Código](https://github.com/EFlamenco/TC1004B_IoT_ESP32/blob/main/main%20(3).py)
