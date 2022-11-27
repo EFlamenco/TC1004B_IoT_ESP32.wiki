@@ -27,4 +27,20 @@ Conexiones utilizadas.
 * Sensor de Distancia Ultrasónico HC-SR04 (Pins Utilizados Trigger=13, Echo=33) Cabe mencionar que en la imagen se utiliza un Arduino como microcontrolador en vez de un ESP32 pero las conexiones son las mismas, solo cambian los pines.                                                                                                                                                                                                                                             
 ![image](https://user-images.githubusercontent.com/119152592/204128583-2deac9fe-c490-4f9f-a2ba-ae521e27a6eb.png)
 
+* Sensor de sonido KY-038 (Pin utilizado 34) Cabe mencionar que en la imagen se utiliza un Arduino como microcontrolador en vez de un ESP32 pero las conexiones son las mismas, solo cambian los pines, además en este caso en la imagen se conecta a un pin digital en vez de analógico como lo realizamos nosotros.                                                                                                                                                                       
+![image](https://user-images.githubusercontent.com/119152592/204128999-00a79c1c-8a92-4859-9b14-a6bfee911f54.png)
+
+* Joystick (Pins Utilizados EjeX=32, EjeY=35) Cabe mencionar que en la imagen se utiliza un Arduino como microcontrolador en vez de un ESP32 pero las conexiones son las mismas, solo cambian los pines, además en este caso el cable azul el cuál esta conectado a un pin digital no o utilizamos nosotros, ya que a través de los pines analógicos leemos los ejes.
+![image](https://user-images.githubusercontent.com/119152592/204129104-83a1dfd3-b945-4133-b640-4bbe79861e98.png)
+
+## Imágenes de nuestras conexiones.
+![image](https://user-images.githubusercontent.com/119152592/204129163-5053218a-6764-46a4-ae92-250bfd7fd268.png)                                                 
+![image](https://user-images.githubusercontent.com/119152592/204129173-a05f3c86-5efe-4666-801d-e7dd59a498cd.png)                                                 
+![image](https://user-images.githubusercontent.com/119152592/204129179-98ea836c-b2ef-429d-9084-f2cf38460e38.png)                                                 
+![image](https://user-images.githubusercontent.com/119152592/204129183-fed858ae-fe2b-4a9a-8813-1514c7972c77.png)                                                 
+![image](https://user-images.githubusercontent.com/119152592/204129190-d1e7bda5-ee4c-42f8-b594-f540f8bd2c9e.png)                                                  
+![image](https://user-images.githubusercontent.com/119152592/204129202-9a3a3a89-ebe0-4924-8f4b-c0f117a0d9c0.png)
+
+
+
 
