@@ -7,7 +7,7 @@ Antes de acceder a las demás páginas es muy importante leer esta información,
 3. Sensor de Distancia Ultrasónico HC-SR04: Lee la distancia entre el sensor y un objeto que tenga enfrente.
 4. Sensor de sonido KY-038: Lee la intensidad del sonido recopilado.
 
-Antes de acceder a las demás paginas es importante leer los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones), ya que sin estas la solución no esta completa.
+Antes de acceder a las demás paginas es importante leer los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones), así como también crear una base de datos en Firebase, la cual puedas crear en [Crear una base de datos de FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Crear-una-base-de-datos-de-FireBase), ya que sin estas la solución no esta completa.
 
 Después de saber que sensor lee cada variable es importante acceder a la pagina [Conexiones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para conocer más al respecto de estos sensores.
 
