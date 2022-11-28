@@ -7,6 +7,8 @@ Antes de acceder a las demás páginas es muy importante leer esta información,
 3. Sensor de Distancia Ultrasónico HC-SR04: Lee la distancia entre el sensor y un objeto que tenga enfrente.
 4. Sensor de sonido KY-038: Lee la intensidad del sonido recopilado.
 
+Antes de acceder a las demás paginas es importante leer los contenidos de las [Configuraciones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Configuraciones), ya que sin estas la solución no esta completa.
+
 Después de saber que sensor lee cada variable es importante acceder a la pagina [Conexiones](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Conexiones) para conocer más al respecto de estos sensores.
 
 Después de revisar la página de conexiones pasar a [Solución ArduinoIDE-FireBase](https://github.com/EFlamenco/TC1004B_IoT_ESP32/wiki/Soluci%C3%B3n-C%C3%B3digo-1) para conocer cómo a través del microcontrolador ESP-32 logramos leer las variables de los sensores y escribirlas en la base de datos de FireBase.
